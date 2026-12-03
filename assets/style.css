@@ -131,3 +131,36 @@ body{
   .page{padding-left:calc(50% - 260px + 34px);padding-right:calc(50% - 260px)}
   .cover{padding-left:14px}
 }
+
+/* ===== v2: 2ページ構成・見開き・収まり調整 ===== */
+.page{padding-bottom:86px}
+.pageno{bottom:72px}
+/* 目次：詰めて1画面、収まらない端末では目次だけスクロール可 */
+.page.toc{overflow-y:auto}
+.toc h2{font-size:30px;margin-bottom:6px}
+.toc .groups{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px}
+.toc .group-block{margin-bottom:7px}
+.toc .group-name{font-size:13.5px;margin-bottom:3px}
+.toc a.member-chip{font-size:13.5px;padding:3px 10px 3px 4px;gap:5px}
+.toc a.member-chip img{width:26px;height:26px}
+/* プロフィール・紹介文は省略せず全文表示 */
+.profile{grid-template-columns:1fr 1fr;gap:3px 12px;font-size:13px;line-height:1.55}
+.profile div{white-space:normal;overflow:visible;text-overflow:clip}
+.memo{display:block;-webkit-line-clamp:unset;line-height:1.8;font-size:15px;margin-top:6px}
+/* 紹介ページのメイン写真 */
+.photo.single{margin:6px 0 8px}
+.photo.single img{height:186px;width:100%;object-fit:cover}
+/* 写真集ページ */
+.album-grid{flex:1;display:flex;flex-direction:column;gap:9px;min-height:0;margin-top:6px}
+.album-grid .photo img{width:100%;height:100%;object-fit:cover}
+.album-main{flex:1.5;min-height:0}
+.album-row{display:flex;gap:9px;flex:1;min-height:0}
+.album-row .photo{flex:1;min-width:0}
+/* 目次から開くときのズームアウト風アニメーション */
+.page.open-anim{animation:zoomOpen .45s ease both}
+@keyframes zoomOpen{0%{transform:scale(1.16);opacity:.25}100%{transform:scale(1);opacity:1}}
+/* 横画面・PC：見開き（左＝紹介、右＝写真集） */
+@media (orientation:landscape) and (min-width:680px){
+  .page{width:50%}
+  .page.spread-on{left:50%;display:flex;flex-direction:column}
+}
