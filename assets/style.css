@@ -264,3 +264,16 @@ body{background:#c9b18a;background-image:radial-gradient(circle at 20% 30%, #d6b
 .toc .group-name{font-size:17px}
 .toc a.member-chip{font-size:15.5px;padding:7px 14px 7px 7px}
 .toc a.member-chip img{width:38px;height:38px}
+
+/* ===== v12: 目次を1列・均等配置に（被り解消） ===== */
+.toc .groups{display:flex;flex-direction:column;justify-content:space-between;flex:1;min-height:0}
+.toc .group-block{display:block}
+.toc .group-name{font-size:16.5px;margin-bottom:5px}
+.toc a.member-chip{font-size:15px;padding:5px 12px 5px 5px}
+.toc a.member-chip img{width:34px;height:34px}
+@media (max-height:740px){
+  .toc h2{font-size:27px}
+  .toc .group-name{font-size:14.5px;margin-bottom:3px}
+  .toc a.member-chip{font-size:13.5px}
+  .toc a.member-chip img{width:28px;height:28px}
+}
