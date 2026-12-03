@@ -243,3 +243,8 @@ body{background:#c9b18a;background-image:radial-gradient(circle at 20% 30%, #d6b
 @media (orientation:landscape) and (min-width:680px){
   .page{padding-left:34px;padding-right:14px}
 }
+
+/* ===== v9: 裏表紙ロゴの縦はみ出し対策 ===== */
+.page.backcover .gmarks{min-height:0}
+.page.backcover .gmark{min-height:0;overflow:hidden}
+.gmark.logo img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}
