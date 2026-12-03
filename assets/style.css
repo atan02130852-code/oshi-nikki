@@ -179,3 +179,10 @@ body{
 @media (orientation:landscape) and (min-width:680px){
   .collage-grid{grid-template-columns:repeat(5,1fr)}
 }
+
+/* ===== v3: 写真の顔位置（切り抜き位置を上寄せ） ===== */
+.photo.single img{height:200px;object-position:50% 15%}
+.album-main img{object-position:50% 18%}
+.album-row .photo img{object-position:50% 20%}
+.cover .faces img{object-position:50% 20%}
+.col-item img{object-position:50% 20%}
