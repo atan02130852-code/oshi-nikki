@@ -186,3 +186,17 @@ body{
 .album-row .photo img{object-position:50% 20%}
 .cover .faces img{object-position:50% 20%}
 .col-item img{object-position:50% 20%}
+
+/* ===== v4: 修正第2回（写真238px・裏表紙） ===== */
+.photo.single img{height:238px}
+.page-intro .memo{font-size:14px;line-height:1.65}
+.page-intro .prof{gap:4px 8px}
+.page-intro .prof div{padding:2px 3px}
+.backcover{align-items:center;text-align:center}
+.backcover::before{left:auto;right:7px}
+.backcover::after{left:auto;right:0}
+.bc-title{font-size:40px;margin-top:26px}
+.bc-sub{font-size:18px;color:var(--sub);margin-top:2px}
+.gmarks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;margin-top:22px}
+.gmark{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 2px;font-size:16px;box-shadow:0 2px 5px rgba(120,90,40,.12)}
+.bc-thanks{margin-top:24px;font-size:13px;color:var(--sub);line-height:1.8}
