@@ -15,7 +15,7 @@
 
   function buildDots() {
     dotsBox.innerHTML = "";
-    var n = spreadMode() ? total / 2 : total;
+    var n = spreadMode() ? Math.ceil(total / 2) : total;
     for (var i = 0; i < n; i++) dotsBox.appendChild(document.createElement("i"));
   }
 
