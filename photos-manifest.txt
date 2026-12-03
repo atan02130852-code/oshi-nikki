@@ -1,0 +1,2 @@
+img1.b64 images/hiromu-1.webp
+img2.b64 images/hiromu-3.webp
