@@ -235,3 +235,6 @@ body{background:#c9b18a;background-image:radial-gradient(circle at 20% 30%, #d6b
 .page.backcover .gmark{height:100%}
 .page.backcover .gmark.logo img{max-height:72%;max-width:88%}
 .page.backcover .gmark.hand{font-size:19px}
+
+/* ===== v7: ロゴセルの中央揃え ===== */
+.gmarks .gmark{display:flex;align-items:center;justify-content:center;text-align:center}
