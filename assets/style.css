@@ -257,3 +257,10 @@ body{background:#c9b18a;background-image:radial-gradient(circle at 20% 30%, #d6b
 .toc a.member-chip{font-size:15px;padding:6px 13px 6px 6px;gap:8px}
 .toc a.member-chip img{width:34px;height:34px}
 .toc h2{font-size:32px}
+
+/* ===== v11: 目次を行間均等配置（最後のグループをヒント文の直上へ） ===== */
+.toc .groups{grid-auto-rows:auto;align-content:space-between}
+.toc .group-block{justify-content:flex-start}
+.toc .group-name{font-size:17px}
+.toc a.member-chip{font-size:15.5px;padding:7px 14px 7px 7px}
+.toc a.member-chip img{width:38px;height:38px}
