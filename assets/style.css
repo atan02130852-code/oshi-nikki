@@ -297,3 +297,13 @@ body{background:#c9b18a;background-image:radial-gradient(circle at 20% 30%, #d6b
 .toc a.member-chip img{width:30px;height:30px}
 .toc h2{font-size:34px;margin:2px 0 10px}
 .toc .src-line{flex-shrink:0;position:relative;z-index:2}
+
+/* ===== v15: 目次を1画面に収める（チップ30pxのまま、間隔で調整） ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.page.toc{padding-top:14px}
+.toc h2{font-size:34px;line-height:1.1;margin:0 0 4px}
+.toc .group-name{font-size:15px;line-height:1.15;margin-bottom:2px}
+.toc .members-row{gap:6px}
+.toc a.member-chip{font-size:15px;padding:3px 8px 3px 5px;gap:6px}
+.toc a.member-chip img{width:30px;height:30px}
+.toc .groups{gap:8px 14px}
