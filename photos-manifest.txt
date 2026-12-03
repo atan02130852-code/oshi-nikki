@@ -1,1 +1,0 @@
-img1.b64 images/logos/onephony.png
