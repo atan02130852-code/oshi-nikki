@@ -1,6 +1,0 @@
-img1.b64 images/gaeul-3.webp
-img2.b64 images/gaeul-5.webp
-img3.b64 images/rose-2.webp
-img4.b64 images/rose-5.webp
-img5.b64 images/jisoo-5.webp
-img6.b64 images/miu-5.webp
