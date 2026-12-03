@@ -230,7 +230,7 @@ body{background:#c9b18a;background-image:radial-gradient(circle at 20% 30%, #d6b
 .sns-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px}
 .sns-btn{display:inline-block;padding:6px 14px;border:1.5px solid var(--accent);border-radius:999px;color:var(--ink);font-size:12.5px;font-weight:700;text-decoration:none;background:rgba(255,255,255,.45)}
 .photo.single img{height:212px}
-.page.backcover{display:flex;flex-direction:column}
+/* backcoverのflexは.page.activeが担う（常時flexは全ページを隠すため削除） */
 .page.backcover .gmarks{flex:1;grid-template-rows:repeat(3,1fr);gap:12px;margin-top:14px;align-content:stretch}
 .page.backcover .gmark{height:100%}
 .page.backcover .gmark.logo img{max-height:72%;max-width:88%}
