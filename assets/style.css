@@ -277,3 +277,13 @@ body{background:#c9b18a;background-image:radial-gradient(circle at 20% 30%, #d6b
   .toc a.member-chip{font-size:13.5px}
   .toc a.member-chip img{width:28px;height:28px}
 }
+
+/* ===== v13: 目次を最初の2列・広げた版に戻し、文字への被せを解消 ===== */
+.toc .groups{display:grid;grid-template-columns:1fr 1fr;flex:1 0 auto;grid-auto-rows:minmax(min-content,1fr);align-content:stretch;gap:12px 16px;min-height:0}
+.toc .group-block{display:flex;flex-direction:column;justify-content:center;margin-bottom:0;min-height:0}
+.toc .group-name{font-size:16px;margin-bottom:7px}
+.toc .members-row{gap:9px}
+.toc a.member-chip{font-size:15px;padding:6px 13px 6px 6px;gap:8px}
+.toc a.member-chip img{width:34px;height:34px}
+.toc h2{font-size:32px}
+.toc .src-line{flex-shrink:0;position:relative;z-index:2}
