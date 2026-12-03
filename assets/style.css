@@ -200,3 +200,28 @@ body{
 .gmarks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;margin-top:22px}
 .gmark{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 2px;font-size:16px;box-shadow:0 2px 5px rgba(120,90,40,.12)}
 .bc-thanks{margin-top:24px;font-size:13px;color:var(--sub);line-height:1.8}
+
+/* ===== v5: 修正第3回（配色変更・ロゴ・表紙の厚み） ===== */
+:root{
+  --paper:#E3D3BA; --paper-edge:#d9c6a4; --ink:#6B4A35; --ink-soft:#8a6a4e;
+  --accent:#B8975A; --accent2:#B8975A; --line:rgba(107,74,53,.25);
+  --margin-line:rgba(184,151,90,.55); --tape:rgba(230,205,150,.85);
+}
+body{background:#c9b18a;background-image:radial-gradient(circle at 20% 30%, #d6bf98 0, transparent 55%),radial-gradient(circle at 85% 80%, #bfa87c 0, transparent 50%)}
+.tape.pink{background:rgba(184,151,90,.5)}
+.tape.blue{background:rgba(160,130,90,.45)}
+.member-head .m-group{color:#3d2a16}
+.nav .toc-btn{background:var(--ink);color:var(--paper)}
+.src a{color:#8a6a34}
+.gmark.logo{background:#fff;padding:8px 6px;display:flex;align-items:center;justify-content:center}
+.gmark.logo img{max-width:100%;max-height:40px;object-fit:contain;display:block}
+.bc-src{margin-top:10px;font-size:10px;color:var(--ink-soft);line-height:1.6;padding:0 6px}
+.page.cover{
+  background-image:linear-gradient(90deg, rgba(107,74,53,.22), rgba(107,74,53,0) 22px), repeating-linear-gradient(90deg, transparent 0 calc(100% - 8px), rgba(107,74,53,.13) calc(100% - 8px) calc(100% - 6px), transparent calc(100% - 6px));
+  box-shadow:inset 0 0 0 1px rgba(107,74,53,.18), inset 0 14px 22px -12px rgba(107,74,53,.45), inset 0 -14px 22px -12px rgba(107,74,53,.45);
+}
+.page.backcover{
+  background-image:linear-gradient(-90deg, rgba(107,74,53,.22), rgba(107,74,53,0) 22px), repeating-linear-gradient(-90deg, transparent 0 calc(100% - 8px), rgba(107,74,53,.13) calc(100% - 8px) calc(100% - 6px), transparent calc(100% - 6px));
+  box-shadow:inset 0 0 0 1px rgba(107,74,53,.18), inset 0 14px 22px -12px rgba(107,74,53,.45), inset 0 -14px 22px -12px rgba(107,74,53,.45);
+}
+.book:has(.page.cover.on), .book:has(.page.backcover.on){box-shadow:0 18px 42px rgba(90,60,20,.4)}
