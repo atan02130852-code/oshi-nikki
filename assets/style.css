@@ -307,3 +307,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .toc a.member-chip{font-size:15px;padding:3px 8px 3px 5px;gap:6px}
 .toc a.member-chip img{width:30px;height:30px}
 .toc .groups{gap:8px 14px}
+
+/* ===== v16: 目次の収まり微調整 ===== */
+.page.toc{padding-top:10px;padding-bottom:80px}
+.toc .groups{gap:6px 14px}
+.toc .src-line{padding-top:2px}
