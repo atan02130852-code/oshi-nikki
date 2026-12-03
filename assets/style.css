@@ -238,3 +238,8 @@ body{background:#c9b18a;background-image:radial-gradient(circle at 20% 30%, #d6b
 
 /* ===== v7: ロゴセルの中央揃え ===== */
 .gmarks .gmark{display:flex;align-items:center;justify-content:center;text-align:center}
+
+/* ===== v8: 見開き時に中央寄せpaddingを打ち消す ===== */
+@media (orientation:landscape) and (min-width:680px){
+  .page{padding-left:34px;padding-right:14px}
+}
