@@ -1,0 +1,10 @@
+img1.b64 images/hiromu-5.webp
+img2.b64 images/hiromu-6.webp
+img3.b64 images/risa-1.webp
+img4.b64 images/risa-2.webp
+img5.b64 images/risa-3.webp
+img6.b64 images/risa-4.webp
+img7.b64 images/risa-5.webp
+img8.b64 images/sakurako-2.webp
+img9.b64 images/sakurako-3.webp
+img10.b64 images/sakurako-4.webp
